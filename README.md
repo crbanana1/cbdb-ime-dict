@@ -2,19 +2,19 @@
 
 基于 **中国历代人物传记资料库（CBDB）** 官方 SQLite 公开版（`cbdb_20261219.sqlite3`）构建的 **libime 拼音/双拼词库**，适配 **安卓版小企鹅输入法（Fcitx5 for Android）** 以及桌面端 Fcitx5。
 
-## 直接下载（Releases）
+## 直接下载（手机免登录一键下载）
 
-请前往 [**Releases 页面**](https://github.com/crbanana1/cbdb-fcitx5-dict/releases/latest) 直接下载预编译词库：
+点击下方链接即可直接下载（也可进入 [`dicts/`](./dicts/) 目录下载）：
 
 ### 1. 合集词库（推荐直接导入）
 
 | 文件 | 格式 | 简繁 | 词条数 | 体积 | 说明 |
 | --- | --- | --- | ---: | ---: | --- |
-| `cbdb_chs.dict` | libime 二进制 | 简体 | 261,560 | 4.7 MB | **推荐**：安卓小企鹅直接导入，加载最快 |
-| `cbdb_chs.txt` | libime 文本 | 简体 | 261,560 | 8.0 MB | 可查阅、二次编辑，小企鹅导入时会自动转 `.dict` |
-| `cbdb_cht.dict` | libime 二进制 | 繁体 | 263,175 | 4.7 MB | 保留 CBDB 原始繁体 |
-| `cbdb_cht.txt` | libime 文本 | 繁体 | 263,175 | 8.1 MB | 繁体纯文本源码 |
-| `cbdb_by_category_dicts.zip` | 压缩包 | 简+繁 | — | — | 按人物/官职/地名/古籍拆分的独立词库合集 |
+| [**cbdb_chs.dict**](https://github.com/crbanana1/cbdb-fcitx5-dict/raw/main/dicts/cbdb_chs.dict) | libime 二进制 | 简体 | 261,560 | 4.7 MB | **推荐**：安卓小企鹅直接导入，加载最快 |
+| [**cbdb_chs.txt**](https://github.com/crbanana1/cbdb-fcitx5-dict/raw/main/dicts/cbdb_chs.txt) | libime 文本 | 简体 | 261,560 | 8.0 MB | 可查阅、二次编辑，小企鹅导入时会自动转 `.dict` |
+| [**cbdb_cht.dict**](https://github.com/crbanana1/cbdb-fcitx5-dict/raw/main/dicts/cbdb_cht.dict) | libime 二进制 | 繁体 | 263,175 | 4.7 MB | 保留 CBDB 原始繁体 |
+| [**cbdb_cht.txt**](https://github.com/crbanana1/cbdb-fcitx5-dict/raw/main/dicts/cbdb_cht.txt) | libime 文本 | 繁体 | 263,175 | 8.1 MB | 繁体纯文本源码 |
+| [**cbdb_by_category_dicts.zip**](https://github.com/crbanana1/cbdb-fcitx5-dict/raw/main/dicts/cbdb_by_category_dicts.zip) | 压缩包 | 简+繁 | — | 15 MB | 按人物/官职/地名/古籍拆分的独立词库合集 |
 
 ### 2. 分模块词库（按需单独启用，位于 `output/by_category/`）
 
