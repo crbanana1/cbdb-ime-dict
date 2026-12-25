@@ -54,7 +54,7 @@ def export_rime_dict(entries: list[tuple[str, str, float]], out_path: Path, name
             "# encoding: utf-8\n"
             "# SPDX-License-Identifier: LicenseRef-MITNC-1.1\n"
             "# Source: China Biographical Database (CBDB) https://cbdb.hsites.harvard.edu/\n"
-            "# Repo: https://github.com/crbanana1/cbdb-fcitx5-dict\n"
+            "# Repo: https://github.com/crbanana1/cbdb-ime-dict\n"
             "---\n"
             f"name: {name}\n"
             f'version: "{version}"\n'
