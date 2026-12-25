@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Copyright (c) 2026 crbanana1
 """Build curated Fcitx5 (libime) Pinyin dictionaries from CBDB SQLite database.
 
 Generates both Simplified Chinese (chs) and Traditional Chinese (cht) dictionaries

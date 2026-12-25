@@ -1,5 +1,6 @@
 # CBDB 历代人物与文史专名拼音词库（Fcitx5 / 安卓小企鹅输入法）
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](./LICENSE)
 [![CBDB Data](https://img.shields.io/badge/CBDB-2026--12--19-blue)](https://github.com/cbdb-project/cbdb_sqlite)
 [![Entries](https://img.shields.io/badge/词条数-261%2C560%20(简)%20%2F%20263%2C175%20(繁)-brightgreen)](#一键直接下载)
 [![Fcitx5](https://img.shields.io/badge/适配-Fcitx5%20%2F%20安卓小企鹅输入法-orange)](https://github.com/fcitx5-android/fcitx5-android)
@@ -108,4 +109,5 @@ python3 build_cbdb_dict.py --db /path/to/cbdb.sqlite3 --out-dir ./output
   - CBDB 项目主页：https://cbdb.hsites.harvard.edu/
   - 北京大学数字人文研究中心 CBDB 在线检索系统：https://pkudh.org/project/cbdb/
   - CBDB 官方 SQLite 发布仓库：https://github.com/cbdb-project/cbdb_sqlite
-- **许可说明**：词库内容衍生自 CBDB 公开数据，使用与再分发请遵循 [CBDB Data Licensing Terms](https://github.com/cbdb-project/cbdb_sqlite/blob/master/LICENSE.md)（学术研究与非商业使用请注明数据来源为 CBDB）；构建脚本 `build_cbdb_dict.py` 可自由修改与复用。
+- **代码、编排与文档许可（`MITNC-1.1`）**：本仓库中的原创构建脚本（[`build_cbdb_dict.py`](./build_cbdb_dict.py)）、清洗校音与权重编排逻辑及文档采用 **[MIT + No Capture License (MITNC-1.1)](./LICENSE)**（`SPDX-License-Identifier: LicenseRef-MITNC-1.1`）授权——对普通开发者、个人用户与科研团队照常免费开放使用、修改和分发，同时保留文本与数据挖掘权利，排除符合条款第 2 节定义的受限 AI 实体（Excluded Parties）抓取、训练或评测使用。
+- **底层历史数据许可**：词库中的底层历代人物、职官、地名、书目数据衍生自 CBDB 公开数据集，仍受上游 [CBDB Data Licensing Terms](https://cbdb.hsites.harvard.edu/cbdb-data-licensing-terms)（含 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 及 CBDB 补充条款，详见 [`cbdb_sqlite/LICENSE.md`](https://github.com/cbdb-project/cbdb_sqlite/blob/master/LICENSE.md)）约束。引用或再分发词库数据时，请同时注明数据来源为 **China Biographical Database (CBDB)** 及所用版本（`cbdb_20261219`）。
